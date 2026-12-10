@@ -1,0 +1,20 @@
+{
+ "name": "Dr. Francisco Simental Lara · Dermatólogo",
+ "short_name": "Dr. Simental",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#F7F3EE",
+ "theme_color": "#0F3B3A",
+ "icons": [
+  {
+   "src": "img/icono-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "img/icono.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
