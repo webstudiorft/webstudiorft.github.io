@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es" data-page="reservar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title data-i18n="tb55f7729">Reservar mesa · Señor Taco</title>
+<meta name="description" content="Reserva tu mesa en Señor Taco, Playa del Carmen. Te confirmamos por WhatsApp." data-i18n-attr="content:tc49dda84">
+<meta name="theme-color" content="#1d1611">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Señor Taco">
+<meta property="og:title" content="Reservar mesa · Señor Taco" data-i18n-attr="content:tb55f7729">
+<meta property="og:description" content="Reserva tu mesa en Señor Taco, Playa del Carmen. Te confirmamos por WhatsApp." data-i18n-attr="content:tc49dda84">
+<meta property="og:locale" content="es_MX">
+
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/estilos.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Señor Taco", "servesCuisine": "Mexicana", "telephone": "+52 984 116 3423", "address": {"@type": "PostalAddress", "streetAddress": "Calle 2 entre Av. 10 y 15, Centro", "postalCode": "77720", "addressLocality": "Playa del Carmen", "addressRegion": "Q.R.", "addressCountry": "MX"}, "geo": {"@type": "GeoCoordinates", "latitude": 20.624089, "longitude": -87.07599}, "aggregateRating": {"@type": "AggregateRating", "ratingValue": 4.6, "reviewCount": 210, "bestRating": 5}, "hasMap": "https://www.google.com/maps/search/?api=1&query=20.624089,-87.07599&query_place_id=ChIJJzAL-i9DTo8RMFW_SyZq8UQ", "acceptsReservations": true}</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="tc9a206a3">Saltar al contenido</a>
+<div class="sample" role="note" data-i18n="tec3a4469">Versión de muestra · Las fotos son de ejemplo y se reemplazan por las reales del negocio</div>
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="index.html" aria-label="Señor Taco"><span class="brand-mark" aria-hidden="true">S</span><span class="brand-name">Señor Taco</span></a>
+    <nav class="nav" id="nav" aria-label="Menú principal" data-i18n-attr="aria-label:t2873868f">
+      <ul><li><a href="index.html" data-i18n="t25a1d414">Inicio</a></li><li><a href="menu.html" data-i18n="t733fa444">Menú</a></li><li><a href="nosotros.html" data-i18n="t22444d4e">Nosotros</a></li><li><a href="galeria.html" data-i18n="td502887d">Galería</a></li><li><a href="reservar.html" aria-current="page" data-i18n="tccaa8569">Reservar</a></li><li><a href="contacto.html" data-i18n="t6d33b096">Contacto</a></li></ul>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" class="lang-b" data-lang="es" aria-pressed="true">Español</button><span aria-hidden="true">|</span><button type="button" class="lang-b" data-lang="en" aria-pressed="false">English</button>
+    </div>
+    <button type="button" class="burger" id="burger" aria-controls="nav" aria-expanded="false" aria-label="Abrir menú" data-i18n-attr="aria-label:te7145d4b"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+<section class="ph">
+  <div class="wrap">
+    <p data-i18n="tccaa8569" class="eyebrow">Reservar</p>
+    <h1 data-i18n="ta3b0f5bf" class="ph-title">Reservar mesa</h1>
+    <p data-i18n="t0cc97cee" class="ph-sub">Llena el formulario y envíalo por WhatsApp. No guardamos tus datos.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap form-wrap">
+    <form class="form" id="resForm" novalidate data-wa="529841163423">
+      <div class="f-row">
+        <label class="f"><span data-i18n="t8a8b40d9">Fecha</span><input type="date" name="fecha" id="f-fecha" required></label>
+        <label class="f"><span data-i18n="td99dd5f1">Hora</span><input type="time" name="hora" id="f-hora" required></label>
+      </div>
+      <div class="f-row">
+        <label class="f"><span data-i18n="t745a5221">Personas</span><input type="number" name="personas" id="f-personas" min="1" max="30" inputmode="numeric" required></label>
+        <label class="f"><span data-i18n="t38e27147">Nombre</span><input type="text" name="nombre" id="f-nombre" autocomplete="name" maxlength="60" required></label>
+      </div>
+      <label class="f"><span data-i18n="t69bf1bbb">Comentarios (opcional)</span><textarea name="comentarios" id="f-com" rows="3" maxlength="300"></textarea></label>
+      <p class="f-err" id="f-err" role="alert" aria-live="assertive"></p>
+      <button type="submit" class="btn btn-red btn-lg btn-full" data-i18n="t01cd1ac2">Preparar reservación</button>
+      <div class="f-ok" id="f-ok" hidden>
+        <p data-i18n="tb77e2448">¡Listo! Toca el botón para enviar tu reservación por WhatsApp.</p>
+        <a class="btn btn-green btn-lg btn-full" id="f-wa" href="#" target="_blank" rel="noopener"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.2A9.8 9.8 0 003.6 17l-1.4 4.8 5-1.3A9.8 9.8 0 1012 2.2zm0 17.8a8 8 0 01-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1112 20zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 01-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 00-.7.3 2.8 2.8 0 00-.9 2.1 4.9 4.9 0 001 2.6 11.2 11.2 0 004.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 001.7-1.2 2.1 2.1 0 00.1-1.2c0-.1-.2-.2-.5-.3z" fill="currentColor"/></svg> <span data-i18n="t95fc0e69">Enviar por WhatsApp</span></a>
+      </div>
+      <p class="note"><span data-i18n="t968006a0">Al enviar aceptas el</span> <a href="privacidad.html" data-i18n="t2fe7448a">aviso de privacidad</a>.</p>
+    </form>
+    <aside class="form-side">
+      <div class="card">
+  <p class="card-h"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> <span data-i18n="t23cb37a3">Horario</span></p>
+  <p class="status" id="status"><span class="status-dot" aria-hidden="true"></span><span id="status-t" data-i18n="t049d55c9">Horario por confirmar</span></p>
+  <ul class="hours" id="hours" data-hours='{"lunes": "", "martes": "", "miercoles": "", "jueves": "", "viernes": "", "sabado": "", "domingo": ""}'><li data-day="0"><span data-i18n="t6af3025c">Lunes</span><span class="h-val" data-i18n="tbfb56d4c">[ESPACIO] Por confirmar</span></li><li data-day="1"><span data-i18n="t1f1b269f">Martes</span><span class="h-val" data-i18n="tbfb56d4c">[ESPACIO] Por confirmar</span></li><li data-day="2"><span data-i18n="t4d13fc9f">Miércoles</span><span class="h-val" data-i18n="tbfb56d4c">[ESPACIO] Por confirmar</span></li><li data-day="3"><span data-i18n="tf37c56c7">Jueves</span><span class="h-val" data-i18n="tbfb56d4c">[ESPACIO] Por confirmar</span></li><li data-day="4"><span data-i18n="t8806c6a6">Viernes</span><span class="h-val" data-i18n="tbfb56d4c">[ESPACIO] Por confirmar</span></li><li data-day="5"><span data-i18n="t408d898a">Sábado</span><span class="h-val" data-i18n="tbfb56d4c">[ESPACIO] Por confirmar</span></li><li data-day="6"><span data-i18n="t86f050d5">Domingo</span><span class="h-val" data-i18n="tbfb56d4c">[ESPACIO] Por confirmar</span></li></ul>
+</div>
+      <div class="card">
+        <p class="card-h"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 3h3.5l1.8 4.4-2.3 1.5a12 12 0 006.1 6.1l1.5-2.3L20 14.5V18a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg> <span data-i18n="t5567d4f7">¿Prefieres llamar?</span></p>
+        <p class="card-big"><a href="tel:+529841163423">+52 984 116 3423</a></p>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="ftr">
+  <div class="wrap ftr-grid">
+    <div>
+      <p class="ftr-brand">Señor Taco</p>
+      <p data-i18n="t641d6e54" class="muted">Taquería en el Centro de Playa del Carmen: tacos de carne y mariscos, y desayunos.</p>
+      <p class="ftr-rate"><span class="stars" aria-hidden="true"><span class="st on"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="currentColor"/></svg></span><span class="st on"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="currentColor"/></svg></span><span class="st on"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="currentColor"/></svg></span><span class="st on"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="currentColor"/></svg></span><span class="st on"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="currentColor"/></svg></span></span> <strong>4.6</strong> · <span data-i18n="t9ea8d97e">210 opiniones en Google</span></p>
+    </div>
+    <div>
+      <p data-i18n="t22c3330d" class="ftr-h">Páginas</p>
+      <ul class="ftr-links"><li><a href="index.html" data-i18n="t25a1d414">Inicio</a></li><li><a href="menu.html" data-i18n="t733fa444">Menú</a></li><li><a href="nosotros.html" data-i18n="t22444d4e">Nosotros</a></li><li><a href="galeria.html" data-i18n="td502887d">Galería</a></li><li><a href="reservar.html" data-i18n="tccaa8569">Reservar</a></li><li><a href="contacto.html" data-i18n="t6d33b096">Contacto</a></li><li><a href="privacidad.html" data-i18n="tea18cbc0">Aviso de privacidad</a></li></ul>
+    </div>
+    <div>
+      <p data-i18n="t71b830d7" class="ftr-h">Visítanos</p>
+      <p>Calle 2 entre Av. 10 y 15, Centro, 77720 Playa del Carmen, Q.R.</p>
+      <p><a href="tel:+529841163423">+52 984 116 3423</a></p>
+      <p><a href="https://www.google.com/maps/dir/?api=1&destination=20.624089,-87.07599&destination_place_id=ChIJJzAL-i9DTo8RMFW_SyZq8UQ" target="_blank" rel="noopener" data-i18n="tc0f035d7">Cómo llegar</a></p>
+    </div>
+  </div>
+  <div class="wrap ftr-bottom">
+    <p>© <span id="yr">2026</span> Señor Taco</p>
+    <p data-i18n="t83cea659">Versión de muestra</p>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/529841163423?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp" data-i18n-attr="aria-label:tfd64c3d8"><svg class="ic" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.2A9.8 9.8 0 003.6 17l-1.4 4.8 5-1.3A9.8 9.8 0 1012 2.2zm0 17.8a8 8 0 01-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1112 20zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 01-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 00-.7.3 2.8 2.8 0 00-.9 2.1 4.9 4.9 0 001 2.6 11.2 11.2 0 004.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 001.7-1.2 2.1 2.1 0 00.1-1.2c0-.1-.2-.2-.5-.3z" fill="currentColor"/></svg></a>
+<script src="js/textos.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

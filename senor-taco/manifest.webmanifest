@@ -1,0 +1,1 @@
+{"name": "Señor Taco", "short_name": "Señor Taco", "start_url": "index.html", "display": "standalone", "background_color": "#f7f0e3", "theme_color": "#1d1611", "icons": [{"src": "img/icono-180.png", "sizes": "180x180", "type": "image/png"}, {"src": "img/icono-512.png", "sizes": "512x512", "type": "image/png"}]}
