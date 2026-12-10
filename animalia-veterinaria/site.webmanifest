@@ -1,0 +1,20 @@
+{
+ "name": "Animalia Veterinaria",
+ "short_name": "Animalia",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#FBF7F0",
+ "theme_color": "#1E4D48",
+ "icons": [
+  {
+   "src": "img/icono-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "img/icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
