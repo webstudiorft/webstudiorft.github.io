@@ -1,0 +1,1 @@
+{"name": "Jae Studio", "short_name": "Jae Studio", "start_url": "index.html", "display": "standalone", "background_color": "#FAF6F0", "theme_color": "#1E3B3A", "icons": [{"src": "img/icono-180.png", "sizes": "180x180", "type": "image/png"}, {"src": "img/icono-512.png", "sizes": "512x512", "type": "image/png"}]}
