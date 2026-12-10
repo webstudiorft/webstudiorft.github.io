@@ -11,16 +11,21 @@
 
   const ATTRS = ['aria-label', 'alt', 'content', 'href', 'placeholder', 'title'];
 
+  /* Calificación y reseñas de Google: cambia solo estos dos números */
+  const RATING = '4.8';
+  const REVIEW_COUNT = '141';
+  function fill(s) { return s.split('{rating}').join(RATING).split('{count}').join(REVIEW_COUNT); }
+
   function applyLang(l) {
     lang = l;
     root.lang = l;
     document.querySelectorAll('[data-es]').forEach(function (el) {
       const v = el.getAttribute('data-' + l);
-      if (v !== null) el.textContent = v;
+      if (v !== null) el.textContent = fill(v);
     });
     ATTRS.forEach(function (a) {
       document.querySelectorAll('[data-' + a + '-' + l + ']').forEach(function (el) {
-        el.setAttribute(a, el.getAttribute('data-' + a + '-' + l));
+        el.setAttribute(a, fill(el.getAttribute('data-' + a + '-' + l)));
       });
     });
     splitHero();
