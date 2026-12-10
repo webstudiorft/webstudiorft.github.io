@@ -142,6 +142,16 @@ p{margin:0 0 1em}
 .rbar .ws-estrellas{--size:1.25rem}
 .rbar small{color:var(--muted);font-size:.9rem}
 @media (max-width:520px){.rbar{border-radius:var(--r)}}
+#opiniones .head{margin-left:auto;margin-right:auto;text-align:center}
+#opiniones .kicker{justify-content:center}
+#opiniones .kicker::before{content:"";height:1px;width:42px;background:var(--a)}
+#opiniones .rbar{margin-left:auto;margin-right:auto;justify-content:center}
+#opiniones .carousel{text-align:center}
+#opiniones .carousel .ws-estrellas{margin-left:auto;margin-right:auto}
+#opiniones .dots{justify-content:center}
+#opiniones .review{text-align:center}
+#opiniones .review footer{justify-content:center}
+#opiniones .r-actions{display:flex;justify-content:center;text-align:center}
 .carousel{position:relative}
 .track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,calc(50% - 9px));gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
 .track::-webkit-scrollbar{display:none}
