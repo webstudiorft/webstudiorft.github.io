@@ -1,4 +1,4 @@
-import os, re, hashlib, urllib.request, pathlib
+import io, os, re, hashlib, urllib.request, pathlib
 PAT = re.compile(r'https://cms-toolkit-artifacts\.artlist\.io/[^"\'\s)<>]+')
 root = pathlib.Path('.')
 changed = False
@@ -13,11 +13,14 @@ for f in root.glob('*/**/*'):
     img.mkdir(parents=True, exist_ok=True)
     for u in urls:
         limpio = u.replace('&amp;', '&')
-        ext = os.path.splitext(limpio.split('?')[0])[1] or '.png'
-        destino = img / ('portada-' + hashlib.sha1(limpio.split('?')[0].encode()).hexdigest()[:8] + ext)
+        destino = img / ('portada-' + hashlib.sha1(limpio.split('?')[0].encode()).hexdigest()[:8] + '.webp')
         if not destino.exists():
             with urllib.request.urlopen(limpio, timeout=60) as r:
-                destino.write_bytes(r.read())
+                datos = r.read()
+            from PIL import Image
+            im = Image.open(io.BytesIO(datos)).convert('RGB')
+            im.thumbnail((2400, 2400))
+            im.save(destino, 'WEBP', quality=82, method=4)
         text = text.replace(u, os.path.relpath(destino, f.parent).replace(os.sep, '/'))
     f.write_text(text, encoding='utf-8')
     changed = True
