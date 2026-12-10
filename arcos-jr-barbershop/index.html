@@ -52,7 +52,7 @@
     <!-- FOTO PROVISIONAL: reemplazar por foto real -->
     <picture>
       <source media="(max-width: 768px)" srcset="img/portada-53b2ba22.webp">
-      <img class="hero-img" src="img/portada-a6943ec8.webp" alt="Imagen ilustrativa: interior de una barbería de barrio con silla clásica de barbero, espejo y luz cálida" data-en-alt="Illustrative image: interior of a neighborhood barbershop with a classic barber chair, mirror and warm light" width="1920" height="1080" loading="lazy" decoding="async">
+      <img class="hero-img" src="img/portada-a6943ec8.webp" alt="Imagen ilustrativa: interior de una barbería de barrio con silla clásica de barbero, espejo y luz cálida" data-en-alt="Illustrative image: interior of a neighborhood barbershop with a classic barber chair, mirror and warm light" width="1920" height="1080" fetchpriority="high" decoding="async">
     </picture>
   </div>
   <div class="hero-shade" aria-hidden="true"></div>
@@ -64,12 +64,13 @@
       <a class="btn btn-red btn-lg" href="agendar.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span data-en="Book an appointment">Agendar cita</span></a>
       <a class="btn btn-ghost btn-lg" href="https://www.google.com/maps/dir/?api=1&destination=CTM%20entre%2030%20y%2035%2C%20Zazil-ha%2C%2077720%20Playa%20del%20Carmen%2C%20Q.R." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg><span data-en="Get directions">Cómo llegar</span></a>
     </div>
-    <p class="hero-rating hero-fade"><span class="hr-lbl" data-en="Google rating:">Calificación de Google:</span> <span class="hr-val" data-en="[SPACE]">[ESPACIO]</span></p>
+    <p class="hero-rating hero-fade"><span class="stars" data-ws="estrellas" style="--r:4.6" aria-hidden="true"></span> <span class="hr-val"><span data-ws="calificacion">4.6</span> · <span data-ws="opiniones">202</span> <span data-en="Google reviews">reseñas de Google</span></span></p>
   </div>
   <p class="illus" data-en="Illustrative image">Imagen ilustrativa</p>
 </section>
 <div class="ribbon" aria-label="Lo esencial" data-en-aria-label="At a glance">
   <ul class="wrap ribbon-in">
+    <li><span class="stars" data-ws="estrellas" style="--r:4.6" aria-hidden="true"></span> <span data-ws="calificacion">4.6</span> · <span data-ws="opiniones">202</span> <span data-en="reviews">reseñas</span></li>
     <li data-en="Open 7 days a week">Abierto los 7 días</li>
     <li data-en="Mon–Sat 9:00–21:30">Lun–Sáb 9:00–21:30</li>
     <li data-en="Sun 9:00–21:00">Dom 9:00–21:00</li>
@@ -134,8 +135,8 @@
     <h2 class="h2 rv" data-en="What clients say on Google">Lo que dicen los clientes en Google</h2>
     <div class="rev-box rv">
       <div class="rev-score">
-        <p class="rev-num" data-en="[SPACE]">[ESPACIO]</p>
-        <p class="rev-sub" data-en="Google rating and number of reviews">Calificación y número de opiniones en Google</p>
+        <p class="rev-num"><span data-ws="calificacion">4.6</span> <span class="stars" data-ws="estrellas" style="--r:4.6" aria-hidden="true"></span></p>
+        <p class="rev-sub"><span data-ws="opiniones">202</span> <span data-en="Google reviews">reseñas en Google</span></p>
       </div>
       <p class="rev-txt" data-en="Been here for a cut? Look up Arcos Jr. Barbershop on Google Maps and share how it went.">¿Ya te cortaste aquí? Busca Arcos Jr. Barbershop en Google Maps y cuenta cómo te fue.</p>
       <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&query=Arcos%20Jr.%20Barbershop%2C%20CTM%20entre%2030%20y%2035%2C%20Zazil-ha%2C%2077720%20Playa%20del%20Carmen%2C%20Q.R." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><span data-en="See it on Google Maps">Ver en Google Maps</span></a>
