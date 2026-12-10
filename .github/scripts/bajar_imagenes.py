@@ -19,8 +19,8 @@ for f in root.glob('*/**/*'):
                 datos = r.read()
             from PIL import Image
             im = Image.open(io.BytesIO(datos)).convert('RGB')
-            im.thumbnail((2400, 2400))
-            im.save(destino, 'WEBP', quality=82, method=4)
+            im.thumbnail((1920, 1920))
+            im.save(destino, 'WEBP', quality=76, method=6)
         text = text.replace(u, os.path.relpath(destino, f.parent).replace(os.sep, '/'))
     f.write_text(text, encoding='utf-8')
     changed = True
