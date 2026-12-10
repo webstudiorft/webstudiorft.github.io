@@ -251,7 +251,7 @@
   /* Formulario: agendar cita por WhatsApp */
   const form = document.getElementById('book-form');
   if (form) {
-    const WA = 'https://wa.me/5219841847513?text=';
+    const WA = 'https://wa.me/529841847513?text=';
     const fDate = form.querySelector('#f-fecha');
     const fTime = form.querySelector('#f-hora');
     const fServ = form.querySelector('#f-servicio');
