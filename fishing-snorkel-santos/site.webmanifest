@@ -1,0 +1,25 @@
+{
+ "name": "Fishing and snorkel in Playa del Carmen with Santos",
+ "short_name": "Santos Tours",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#F7F2EA",
+ "theme_color": "#0E2F44",
+ "icons": [
+  {
+   "src": "img/icono-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "img/icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "img/icono.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
