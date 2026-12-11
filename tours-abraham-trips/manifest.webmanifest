@@ -1,0 +1,25 @@
+{
+ "name": "Tours Abraham Trips",
+ "short_name": "Abraham Trips",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#F7F2E8",
+ "theme_color": "#0C4A52",
+ "icons": [
+  {
+   "src": "img/icono-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "img/icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "img/icono.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
