@@ -1,0 +1,26 @@
+{
+ "name": "Basic Foodie",
+ "short_name": "Basic Foodie",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#FAF6EE",
+ "theme_color": "#2E4A3B",
+ "lang": "es",
+ "icons": [
+  {
+   "src": "img/icono-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "img/icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "img/favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
