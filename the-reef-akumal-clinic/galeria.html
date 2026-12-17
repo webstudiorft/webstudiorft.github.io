@@ -59,7 +59,7 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
 .burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}.burger[aria-expanded=true] span:nth-child(2){opacity:0}.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 @media (max-width:1000px){
  .burger{display:flex}
- .nav{position:fixed;left:0;right:0;top:var(--navtop,100px);bottom:0;background:var(--bg);flex-direction:column;align-items:stretch;padding:16px 20px 32px;gap:2px;transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .35s,transform .35s,visibility .35s;overflow-y:auto}
+ .nav{position:fixed;left:auto;right:10px;top:calc(var(--navtop,100px) + 6px);bottom:auto;width:clamp(230px,26vw,320px);max-height:calc(100vh - var(--navtop,100px) - 20px);background:var(--bg);border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.18);flex-direction:column;align-items:stretch;padding:8px 14px 14px;gap:2px;transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .35s,transform .35s,visibility .35s;overflow-y:auto}
  .nav.open{opacity:1;visibility:visible;transform:none}
  .nav>a:not(.btn){font-size:1.15rem;padding:12px 8px;border-bottom:1px solid var(--line);border-radius:0}
  .nav>a:not(.btn)::after{display:none}
