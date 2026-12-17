@@ -246,6 +246,103 @@
     });
   }
 
+  /* ---------- encuesta -> WhatsApp ---------- */
+  const survey = document.getElementById('encuesta');
+  if (survey) {
+    const pad2 = n => String(n).padStart(2, '0');
+    const nw = new Date();
+    const todayS = nw.getFullYear() + '-' + pad2(nw.getMonth() + 1) + '-' + pad2(nw.getDate());
+    const sDate = survey.querySelector('#s-date');
+    if (sDate) sDate.min = todayS;
+    const sBox = document.getElementById('s-send-box');
+    const sSend = document.getElementById('s-wa-send');
+    const chosen = nm => {
+      const r = survey.querySelector('input[name="' + nm + '"]:checked');
+      return r ? r.parentNode.querySelector('span:last-child').textContent.trim() : '';
+    };
+    const flag = (el, errId, bad) => {
+      const p = document.getElementById(errId);
+      const holder = el.closest('.field');
+      if (holder) holder.classList.toggle('invalid', bad);
+      if (p) p.textContent = bad ? errText(p) : '';
+      return bad;
+    };
+    const hideBox = () => { sBox.hidden = true; };
+    survey.addEventListener('change', hideBox);
+    survey.addEventListener('input', hideBox);
+    survey.addEventListener('submit', ev => {
+      ev.preventDefault();
+      const nameEl = survey.querySelector('#s-name');
+      const n = nameEl.value.trim();
+      const d = sDate ? sDate.value : '';
+      const opEl = survey.querySelector('input[name="op"]');
+      const tipoEl = survey.querySelector('input[name="tipo"]');
+      const e1 = flag(opEl, 'e-op', !survey.querySelector('input[name="op"]:checked'));
+      const e2 = flag(tipoEl, 'e-tipo', !survey.querySelector('input[name="tipo"]:checked'));
+      const e3 = flag(nameEl, 'e-sname', n.length < 2);
+      const e4 = flag(sDate, 'e-sdate', !!d && d < todayS);
+      if (e1 || e2 || e3 || e4) { sBox.hidden = true; (e1 ? opEl : e2 ? tipoEl : e3 ? nameEl : sDate).focus(); return; }
+      const en = lang === 'en';
+      let t = (en ? 'Hello, my name is ' : 'Hola, soy ') + n + '.';
+      t += '\n' + (en ? 'I want to: ' : 'Quiero: ') + chosen('op');
+      t += '\n' + (en ? 'Property type: ' : 'Tipo de inmueble: ') + chosen('tipo');
+      const ubi = survey.querySelector('#s-ubi').value.trim();
+      if (ubi) t += '\n' + (en ? 'Location: ' : 'Ubicación: ') + ubi;
+      const rec = chosen('rec');
+      if (rec) t += '\n' + (en ? 'Bedrooms: ' : 'Recámaras: ') + rec;
+      const pres = survey.querySelector('#s-pres').value.trim();
+      if (pres) t += '\n' + (en ? 'Budget: ' : 'Presupuesto: ') + pres;
+      if (d) {
+        const [y, mo, da] = d.split('-');
+        t += '\n' + (en ? 'Preferred date: ' + mo + '/' + da + '/' + y : 'Fecha preferida: ' + da + '/' + mo + '/' + y);
+      }
+      const extra = survey.querySelector('#s-msg').value.trim();
+      if (extra) t += '\n' + extra;
+      sSend.href = 'https://wa.me/' + WA_NUM + '?text=' + encodeURIComponent(t);
+      sBox.hidden = false;
+      sSend.focus();
+    });
+  }
+
+  /* ---------- buscador rápido (inicio) -> WhatsApp ---------- */
+  const quick = document.getElementById('quick');
+  if (quick) {
+    const st2 = document.getElementById('q-step2');
+    const st3 = document.getElementById('q-step3');
+    const qBox = document.getElementById('q-send-box');
+    const qSend = document.getElementById('q-wa-send');
+    const qSum = document.getElementById('q-sum');
+    const pick = nm => {
+      const r = quick.querySelector('input[name="' + nm + '"]:checked');
+      if (!r) return '';
+      const l = r.parentNode.querySelector('.lbl');
+      return (l || r.parentNode).textContent.trim();
+    };
+    const stR = document.getElementById('q-rent');
+    const update = () => {
+      const isRent = !!quick.querySelector('input[name="qop"][value="2"]:checked');
+      stR.hidden = !isRent;
+      const rt = isRent ? pick('qrenta') : '';
+      const a0 = pick('qop');
+      const a = isRent ? (rt ? a0 + ' (' + rt + ')' : '') : a0;
+      const b = pick('qtipo'), c = pick('qubi');
+      st2.hidden = !a;
+      st3.hidden = !(a && b);
+      const done = a && b && c;
+      qBox.hidden = !done;
+      if (done) {
+        const en = lang === 'en';
+        const t = en
+          ? 'Hello, I saw your website. I want to: ' + a + '\nProperty type: ' + b + '\nLocation: ' + c
+          : 'Hola, vi su página web. Quiero: ' + a + '\nTipo de inmueble: ' + b + '\nUbicación: ' + c;
+        qSum.textContent = a + ' · ' + b + ' · ' + c;
+        qSend.href = 'https://wa.me/' + WA_NUM + '?text=' + encodeURIComponent(t);
+      }
+    };
+    quick.addEventListener('change', update);
+    quick.addEventListener('submit', ev => ev.preventDefault());
+  }
+
   /* ---------- año ---------- */
   document.querySelectorAll('[data-year]').forEach(el => { el.textContent = String(new Date().getFullYear()); });
 
